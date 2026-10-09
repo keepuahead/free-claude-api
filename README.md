@@ -75,7 +75,7 @@ model="claude-sonnet"
 base_url = "https://api.anthropic.com/v1"
 
 # After (80% cheaper - same Claude!)
-base_url = "https://freeaiapikey.com/v1"
+base_url = "https://api.freeaiapikey.com/v1"
 ```
 
 ### 🚀 **No Rate Limits**
@@ -125,7 +125,7 @@ FreeAIAPIKey works seamlessly with your favorite Claude tools. **Just change the
     "freeai": {
       "env": {
         "FREEAI_API_KEY": "your-api-key",
-        "FREEAI_BASE_URL": "https://freeaiapikey.com/v1"
+        "FREEAI_BASE_URL": "https://api.freeaiapikey.com/v1"
       }
     }
   }
@@ -134,7 +134,7 @@ FreeAIAPIKey works seamlessly with your favorite Claude tools. **Just change the
 
 ### n8n
 ```
-Base URL: https://freeaiapikey.com/v1
+Base URL: https://api.freeaiapikey.com/v1
 API Key: your-freeaiapikey
 Model: claude-opus or claude-sonnet
 ```
@@ -146,7 +146,7 @@ from langchain_openai import ChatOpenAI
 llm = ChatOpenAI(
     model="claude-opus",
     openai_api_key="your-api-key",
-    openai_api_base="https://freeaiapikey.com/v1"
+    openai_api_base="https://api.freeaiapikey.com/v1"
 )
 ```
 
@@ -160,7 +160,7 @@ llm = ChatOpenAI(
 base_url = "https://api.anthropic.com/v1"
 
 # After (FreeAIAPIKey)
-base_url = "https://freeaiapikey.com/v1"
+base_url = "https://api.freeaiapikey.com/v1"
 ```
 
 ### Option 2: Use OpenAI SDK Format
@@ -169,7 +169,7 @@ from openai import OpenAI
 
 client = OpenAI(
     api_key="your-api-key",
-    base_url="https://freeaiapikey.com/v1"
+    base_url="https://api.freeaiapikey.com/v1"
 )
 
 response = client.chat.completions.create(
@@ -218,7 +218,7 @@ A: Absolutely. 99.9% uptime SLA, no rate limits, and many startups run productio
 A: $2 gets you hundreds of Claude Opus conversations or thousands of Sonnet calls. Enough to fully test both models.
 
 **Q: Do I need to change my code?**  
-A: Just change your `base_url` to `https://freeaiapikey.com/v1`. Everything else works exactly the same.
+A: Just change your `base_url` to `https://api.freeaiapikey.com/v1`. Everything else works exactly the same.
 
 **Q: Is my data private?**  
 A: Yes. We don't store your prompts or Claude's responses. Temporary caching only.
